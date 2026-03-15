@@ -1,0 +1,14 @@
+{
+  "board": {
+
+  },
+  "pieces": {
+    "P": { "top": 227, "grip_width": 165 },
+    "N": { "top": 237, "grip_width": 135 },
+    "B": { "top": 234, "grip_width": 145 },
+    "R": { "top": 127, "grip_width": 165 },
+    "Q": { "top": 240, "grip_width": 195 },
+    "K": { "top": 245, "grip_width": 195 }
+  },
+  "capture_bin": { "x": 0, "y": 0, "z": 0 }
+}

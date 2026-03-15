@@ -1,0 +1,31 @@
+Model/Dataset_creation/real_games_dataset/
+
+# Ignore everything in the Models folder
+Model/Model_Training/Models/*
+
+# Re-allow subdirectories so Git can traverse them
+!Model/Model_Training/Models/*/
+
+# Ignore all keras model files by default
+Model/Model_Training/Models/**/*.keras
+
+# Keep only the best models
+!Model/Model_Training/Models/**/*_best_model.keras
+
+# Ignore all logs
+Model/Model_Training/Models/**/logs/
+
+# Ignore the entire 256f model directory (too big, download link in README of /Model)
+Model/Model_Training/Models/chess_256f_20b_3500k/
+
+Model/chess_mcts/target/
+Model/chess_mcts/Cargo.lock
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.pytest_cache/
